@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- Thêm chữ '-windows' vào sau phiên bản net của bạn (ví dụ net8.0-windows) -->
+		<TargetFramework>net8.0-windows</TargetFramework>
+
+		<!-- Thêm dòng này để cho phép dùng thư viện Form (UI) -->
+		<UseWindowsForms>true</UseWindowsForms>
+
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<BaseOutputPath>..\FlightApp\bin\Debug\net8.0-windows\Plugins\</BaseOutputPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\PluginContract\PluginContract.csproj" />
+	</ItemGroup>
+
+</Project>
